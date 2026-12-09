@@ -1,0 +1,57 @@
+:root {
+  --fundo: #faf7f2;
+  --cartao: #ffffff;
+  --texto: #2b2620;
+  --suave: #6f665c;
+  --destaque: #b4552d;
+  --borda: #e8e1d6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+}
+header {
+  text-align: center;
+  padding: 2.5rem 1rem 1.5rem;
+}
+header h1 { margin: 0 0 .4rem; font-size: 2rem; }
+header p { margin: 0; color: var(--suave); }
+main { max-width: 760px; margin: 0 auto; padding: 0 1rem 2rem; }
+.ferramentas { display: flex; flex-direction: column; gap: .75rem; }
+#busca {
+  width: 100%; padding: .8rem 1rem; font-size: 1rem;
+  border: 1px solid var(--borda); border-radius: 12px; background: #fff;
+}
+.filtros { display: flex; flex-wrap: wrap; gap: .5rem; }
+.filtros button {
+  border: 1px solid var(--borda); background: #fff; color: var(--texto);
+  padding: .45rem .9rem; border-radius: 999px; cursor: pointer; font-size: .95rem;
+}
+.filtros button.ativo { background: var(--destaque); border-color: var(--destaque); color: #fff; }
+.contador { color: var(--suave); font-size: .9rem; margin: 1rem 0 .5rem; }
+.lista { display: flex; flex-direction: column; gap: .75rem; }
+.cartao {
+  display: flex; align-items: center; gap: 1rem;
+  background: var(--cartao); border: 1px solid var(--borda); border-radius: 14px;
+  padding: 1rem; text-decoration: none; color: inherit;
+  transition: transform .1s, box-shadow .1s;
+}
+.cartao:hover { transform: translateY(-2px); box-shadow: 0 4px 14px rgba(0,0,0,.07); }
+.icone {
+  font-size: 1.6rem; width: 3rem; height: 3rem; flex: none;
+  display: grid; place-items: center; background: var(--fundo); border-radius: 12px;
+}
+.corpo { flex: 1; min-width: 0; }
+.corpo h2 { font-size: 1.05rem; margin: 0 0 .2rem; }
+.corpo p { margin: 0 0 .4rem; color: var(--suave); font-size: .92rem; }
+.tags { display: flex; gap: .4rem; flex-wrap: wrap; }
+.tags span {
+  font-size: .75rem; padding: .15rem .55rem; border-radius: 999px;
+  background: var(--fundo); color: var(--suave); border: 1px solid var(--borda);
+}
+.abrir { color: var(--destaque); font-weight: 600; white-space: nowrap; }
+.vazio { text-align: center; color: var(--suave); }
+footer { text-align: center; color: var(--suave); font-size: .85rem; padding: 2rem 1rem; }

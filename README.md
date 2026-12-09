@@ -1,0 +1,17 @@
+# Biblioteca de Mídia
+
+Site simples com atalhos para playlists do YouTube (louvor, músicas e vídeos).
+
+## Como adicionar uma playlist
+
+1. Abra o arquivo `playlists.js` (no GitHub, clique no arquivo e depois no lápis ✏️ para editar).
+2. Copie um bloco `{ ... },` e cole antes do `];` no final.
+3. Troque o título, a descrição, a categoria, o tipo ("Vídeo" ou "Áudio") e o link.
+4. Clique em **Commit changes**. Em um ou dois minutos o site é atualizado.
+
+## Arquivos
+
+- `index.html` – a página
+- `playlists.js` – **a lista de playlists (o único arquivo que você precisa editar)**
+- `estilo.css` – cores e aparência
+- `app.js` – monta os cartões, busca e filtros

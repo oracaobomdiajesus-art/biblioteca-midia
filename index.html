@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biblioteca de Mídia</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Biblioteca de Mídia</h1>
+    <p>Atalhos para playlists de louvor, músicas e vídeos no YouTube</p>
+  </header>
+
+  <main>
+    <div class="ferramentas">
+      <input id="busca" type="search" placeholder="Buscar playlist..." aria-label="Buscar playlist">
+      <div id="filtros" class="filtros" role="group" aria-label="Filtrar por categoria"></div>
+    </div>
+    <p id="contador" class="contador"></p>
+    <section id="lista" class="lista"></section>
+  </main>
+
+  <footer>Feito com carinho 💛</footer>
+
+  <script src="playlists.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
