@@ -9,9 +9,21 @@ Site simples com atalhos para playlists do YouTube (louvor, músicas e vídeos).
 3. Troque o título, a descrição, a categoria, o tipo ("Vídeo" ou "Áudio") e o link.
 4. Clique em **Commit changes**. Em um ou dois minutos o site é atualizado.
 
+## Como adicionar uma música ou hino
+
+1. Abra o arquivo `indice.js` e clique no lápis ✏️.
+2. Acrescente uma linha no formato `#SIGLA/cantor/música/trecho`, por exemplo
+   `#H/Fernanda Brum/#?/Espírito Santo, ora por mim`.
+3. Use `H` para hino, `M` para música e `#?` quando não souber a informação.
+4. Clique em **Commit changes**.
+
+As siglas ficam na Central de Legendas, no arquivo `legendas.js`. Uma sigla nova criada lá aparece sozinha no site.
+
 ## Arquivos
 
 - `index.html` – a página
 - `playlists.js` – **a lista de playlists (o único arquivo que você precisa editar)**
+- `indice.js` – **o índice de músicas e hinos**
+- `legendas.js` – a central de legendas (siglas H, M, #?)
 - `estilo.css` – cores e aparência
-- `app.js` – monta os cartões, busca e filtros
+- `app.js` e `indice-app.js` – montam os cartões, a busca e os filtros

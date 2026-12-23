@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Biblioteca de Mídia</title>
-  <meta name="claude:search" content="Biblioteca de atalhos para playlists do YouTube de louvor, músicas e vídeos. Cartões com busca e filtros por categoria que abrem cada playlist no YouTube. Visual claro e simples, em português.">
+  <meta name="claude:search" content="Biblioteca de atalhos para playlists do YouTube de louvor, músicas e vídeos, com um índice de músicas e hinos e uma central de legendas. Cartões com busca e filtros que abrem cada playlist ou busca no YouTube. Visual claro e simples, em português.">
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
@@ -13,18 +13,56 @@
     <p>Atalhos para playlists de louvor, músicas e vídeos no YouTube</p>
   </header>
 
+  <nav class="menu">
+    <a href="#playlists">Playlists</a>
+    <a href="#musicas">Músicas e Hinos</a>
+    <a href="#legendas">Legendas</a>
+  </nav>
+
   <main>
+    <section id="playlists">
+    <h2 class="titulo-secao">Playlists</h2>
     <div class="ferramentas">
       <input id="busca" type="search" placeholder="Buscar playlist..." aria-label="Buscar playlist">
       <div id="filtros" class="filtros" role="group" aria-label="Filtrar por categoria"></div>
     </div>
     <p id="contador" class="contador"></p>
-    <section id="lista" class="lista"></section>
+    <div id="lista" class="lista"></div>
+    </section>
+
+    <section id="musicas">
+      <h2 class="titulo-secao">Músicas e Hinos</h2>
+      <div class="ferramentas">
+        <input id="indice-busca" type="search" placeholder="Buscar por cantor, música ou trecho..." aria-label="Buscar música">
+        <div id="indice-filtros" class="filtros" role="group" aria-label="Filtrar por tipo"></div>
+      </div>
+      <p id="indice-contador" class="contador"></p>
+      <div id="indice-lista" class="lista"></div>
+    </section>
+
+    <section id="legendas">
+      <h2 class="titulo-secao">Legendas</h2>
+      <div class="painel">
+        <h3>Central de legendas</h3>
+        <p>O que cada sigla quer dizer em todo o site.</p>
+        <table id="central-legendas">
+          <thead><tr><th>Sigla</th><th>Significado</th><th>Onde aparece</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <h3>Como escrever uma linha do índice</h3>
+        <p>Os campos vêm nesta ordem, separados por <code>/</code>, e cada linha começa com <code>#</code>:</p>
+        <ol id="ordem-campos"></ol>
+        <p class="exemplo"><code>#H/Fernanda Brum/#?/Espírito Santo, ora por mim</code></p>
+      </div>
+    </section>
   </main>
 
   <footer>Feito com carinho 💛</footer>
 
   <script src="playlists.js"></script>
   <script src="app.js"></script>
+  <script src="legendas.js"></script>
+  <script src="indice.js"></script>
+  <script src="indice-app.js"></script>
 </body>
 </html>

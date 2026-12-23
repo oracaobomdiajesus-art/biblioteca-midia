@@ -21,7 +21,7 @@ header h1 { margin: 0 0 .4rem; font-size: 2rem; }
 header p { margin: 0; color: var(--suave); }
 main { max-width: 760px; margin: 0 auto; padding: 0 1rem 2rem; }
 .ferramentas { display: flex; flex-direction: column; gap: .75rem; }
-#busca {
+#busca, #indice-busca {
   width: 100%; padding: .8rem 1rem; font-size: 1rem;
   border: 1px solid var(--borda); border-radius: 12px; background: #fff;
 }
@@ -55,3 +55,36 @@ main { max-width: 760px; margin: 0 auto; padding: 0 1rem 2rem; }
 .abrir { color: var(--destaque); font-weight: 600; white-space: nowrap; }
 .vazio { text-align: center; color: var(--suave); }
 footer { text-align: center; color: var(--suave); font-size: .85rem; padding: 2rem 1rem; }
+
+/* Menu e seções */
+.menu {
+  position: sticky; top: 0; z-index: 5; display: flex; justify-content: center; flex-wrap: wrap;
+  gap: .25rem; padding: .6rem 1rem; background: var(--fundo); border-bottom: 1px solid var(--borda);
+}
+.menu a {
+  color: var(--texto); text-decoration: none; padding: .5rem .9rem; border-radius: 999px; font-weight: 600;
+}
+.menu a:hover { background: #fff; }
+html { scroll-padding-top: 64px; }
+main > section { padding-top: 1.5rem; }
+.titulo-secao { font-size: 1.4rem; margin: .5rem 0 1rem; }
+
+/* Índice de músicas */
+.cartao.musica { cursor: default; }
+.cartao.musica:hover { transform: none; box-shadow: none; }
+.trecho { font-style: italic; }
+.campos { display: flex; flex-wrap: wrap; gap: .3rem 1rem; font-size: .85rem; }
+.campo .rotulo { color: var(--suave); margin-right: .3rem; }
+.desconhecido { color: var(--suave); border-bottom: 1px dotted var(--suave); cursor: help; }
+a.abrir { text-decoration: none; }
+
+/* Legendas */
+.painel { background: #fff; border: 1px solid var(--borda); border-radius: 14px; padding: 1rem 1.2rem; }
+.painel h3 { margin: .5rem 0 .3rem; font-size: 1.05rem; }
+.painel p { color: var(--suave); margin: .2rem 0 .8rem; }
+.painel table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; font-size: .95rem; }
+.painel th, .painel td { text-align: left; padding: .5rem; border-bottom: 1px solid var(--borda); }
+.painel th { color: var(--suave); font-weight: 600; font-size: .85rem; }
+.painel .sigla { font-weight: 700; color: var(--destaque); white-space: nowrap; }
+.painel code { background: var(--fundo); padding: .1rem .35rem; border-radius: 6px; overflow-wrap: anywhere; }
+.painel ol { margin: 0 0 .8rem; }
