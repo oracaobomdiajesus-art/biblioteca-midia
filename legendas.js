@@ -8,10 +8,18 @@
 */
 
 const LEGENDAS = {
-  // Tipo de áudio (primeiro campo de cada linha do índice)
+  // Tipo de áudio (primeiro campo de cada linha do índice; o que não é ação pode ter mais de uma letra)
   tipos: {
-    H: { nome: "Hino", icone: "🙏" },
-    M: { nome: "Música", icone: "🎵" },
+    HI: { nome: "Hino", icone: "🙏" },
+    MU: { nome: "Música", icone: "🎵" },
+    NI: { nome: "Nicho", icone: "🏷️" },
+  },
+  // Ações (sempre uma letra só)
+  acoes: {
+    M: "Mandar mensagem",
+    N: "Anotar",
+    V: "Ver",
+    S: "Pesquisar (search)",
   },
   // Marcador de informação desconhecida
   desconhecido: { sigla: "#?", nome: "Não sei a informação da vez" },

@@ -2,7 +2,7 @@
 (function () {
   const DESC = LEGENDAS.desconhecido.sigla;
 
-  // Separa as linhas: cada uma começa com #SIGLA/ (ex.: #H/ ou #M/). O "#?" não separa.
+  // Separa as linhas: cada uma começa com #SIGLA/ (ex.: #HI/ ou #MU/). O "#?" não separa.
   function lerIndice(texto) {
     return texto
       .split(/#(?=[A-Za-z]+\/)/)
@@ -111,6 +111,7 @@
   const central = document.getElementById("central-legendas");
   const linhas = [
     ...Object.entries(LEGENDAS.tipos).map(([s, t]) => [s, t.icone + " " + t.nome, "Tipo de áudio"]),
+    ...Object.entries(LEGENDAS.acoes || {}).map(([s, n]) => [s, n, "Ação"]),
     [DESC, LEGENDAS.desconhecido.nome, "Qualquer campo"],
     ["🎬", "Vídeo", "Tipo de playlist"],
     ["🎵", "Áudio", "Tipo de playlist"],
