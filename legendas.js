@@ -13,6 +13,10 @@ const LEGENDAS = {
     HI: { nome: "Hino", icone: "🙏" },
     MU: { nome: "Música", icone: "🎵" },
     NI: { nome: "Nicho", icone: "🏷️" },
+    PERG: { nome: "Pergunta", icone: "❓" },
+    REF: { nome: "Referência", icone: "🔗" },
+    PASS: { nome: "Passagem bíblica", icone: "📖" },
+    DF: { nome: "Definição", icone: "📝" },
   },
   // Ações (sempre uma letra só)
   acoes: {
@@ -21,8 +25,8 @@ const LEGENDAS = {
     V: "Ver",
     S: "Pesquisar (search)",
   },
-  // Marcador de informação desconhecida
-  desconhecido: { sigla: "#?", nome: "Não sei a informação da vez" },
+  // Marcador de dúvida (informação que ainda não sei)
+  desconhecido: { sigla: "#?", nome: "Dúvida" },
   // Ordem dos campos em cada linha do índice
   ordem: ["Sigla do tipo de áudio", "Nome do cantor", "Nome da música", "Trecho da música"],
 };

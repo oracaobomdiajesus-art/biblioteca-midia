@@ -14,7 +14,7 @@ Site simples com atalhos para playlists do YouTube (louvor, músicas e vídeos).
 1. Abra o arquivo `indice.js` e clique no lápis ✏️.
 2. Acrescente uma linha no formato `#SIGLA/cantor/música/trecho`, por exemplo
    `#HI/Fernanda Brum/#?/Espírito Santo, ora por mim`.
-3. Use `HI` para hino, `MU` para música e `#?` quando não souber a informação.
+3. Use `HI` para hino, `MU` para música e `#?` (dúvida) quando não souber a informação.
 4. Clique em **Commit changes**.
 
 As siglas ficam na Central de Legendas, no arquivo `legendas.js`. Uma sigla nova criada lá aparece sozinha no site.

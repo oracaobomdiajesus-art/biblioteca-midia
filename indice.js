@@ -6,7 +6,7 @@
     #SIGLA/cantor/música/trecho
   Ex.:  #HI/Fernanda Brum/#?/Espírito Santo, ora por mim
 
-  Siglas: HI = Hino, MU = Música. Use #? quando não souber a informação.
+  Siglas: HI = Hino, MU = Música. Use #? (dúvida) quando não souber a informação.
   As siglas ficam no arquivo legendas.js.
 */
 

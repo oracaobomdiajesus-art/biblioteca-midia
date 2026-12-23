@@ -110,7 +110,7 @@
   // Central de legendas
   const central = document.getElementById("central-legendas");
   const linhas = [
-    ...Object.entries(LEGENDAS.tipos).map(([s, t]) => [s, t.icone + " " + t.nome, "Tipo de áudio"]),
+    ...Object.entries(LEGENDAS.tipos).map(([s, t]) => [s, t.icone + " " + t.nome, "Tipo"]),
     ...Object.entries(LEGENDAS.acoes || {}).map(([s, n]) => [s, n, "Ação"]),
     [DESC, LEGENDAS.desconhecido.nome, "Qualquer campo"],
     ["🎬", "Vídeo", "Tipo de playlist"],
